@@ -25,8 +25,7 @@ public class YoutubeController {
             @RequestParam(value = "genre",defaultValue = "tech") String genre
     ){
         String message = """
-                Provide a list of the top 5 most popular youtubers based on their subscriber counts in {genre} domain. If you are not sure or don't have an answer, simply respond "I don't know".
-                Provide concise and to the point response.
+                Provide a list of the top 5 most popular youtubers and their subscriber counts in {genre} domain. If you are not sure or don't have an answer, simply respond "I don't know".
                 """;
 
         PromptTemplate promptTemplate = new PromptTemplate(message);
